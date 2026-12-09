@@ -11,14 +11,4 @@ Lizenz: CC BY 4.0. Weitergabe und Zitat sind mit Nennung des Autors erlaubt.
 
 Sven H.
 
-## Keyboard Shortcuts
-
-| Key | Action |
-| :--- | :--- |
-
-| `/` | Focus the sidebar search bar |
-| `←` / `→` | Navigate to the previous or next document |
-| `Esc` | Exit search input |
-
-
 2026-12-09 9:00
