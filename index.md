@@ -21,6 +21,4 @@ Sven H.
 | `Esc` | Exit search input |
 
 
-tags: xgitslate architecture markdown github-pages
-
-2026-12-08 21:33
+2026-12-09 9:00
