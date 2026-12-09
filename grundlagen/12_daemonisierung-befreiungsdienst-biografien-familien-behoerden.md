@@ -1,3 +1,4 @@
+<!-- menu: Vertiefung -->
 # **Dämonisierung und Befreiungsdienst: Wie ein Verdacht in Biografien, Familien und Behörden wirken kann**
 *Eine Vertiefung dazu, wie ein dämonisierender Verdacht im Umfeld der New Apostolic Reformation und verwandter charismatischer Strömungen in Biografien, Familien und Institutionen wirken kann. Beschrieben werden Weltbild, Netzwerke und Ausbildung, die Verfestigung des Verdachts, Befreiungsdienst, Sündenbockbildung, Manipulation und Gaslighting sowie sich selbst verstärkende Kreisläufe. Besonders betrachtet werden Behörden, Arztpraxen, Kindergärten und Grundschulen. Erwogen wird auch, wie eine religiöse Zuschreibung in die Sprache seelischer Störung wechseln und amtliches Handeln bestimmen kann. Die ersten Abschnitte legen die Grundlagen. Wer die Einführung kennt, kann bei „Wie der Verdacht entsteht und sich verfestigt“ einsteigen.*
 ## **Worum es geht**
