@@ -1,0 +1,23 @@
+# Site Identity
+title: Religion und Gesellschaft
+author: Sven H.
+description: Religionsbezogene Herrschaftsansprüche und ihre Wirkungen auf Personen, Gruppen und Gesellschaft.
+
+# Defaults
+defaults:
+  - scope:
+      path: "" # applies to all files in the repo
+    values:
+      layout: "default" # default layout selected
+
+# UI Labels (Configurable without touching HTML)
+ui:
+  theme_button: "Switch Mode"
+  default_section_label: "Links"
+  menu_header: "Gitslate"
+  prev_label: "Previous"
+  next_label: "Next"
+
+# Jekyll Settings
+remote_theme: jekyll/minima
+data_source: .
