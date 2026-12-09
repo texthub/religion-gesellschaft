@@ -3,21 +3,29 @@ title: Religion und Gesellschaft
 author: Sven H.
 description: Religionsbezogene Herrschaftsansprüche und ihre Wirkungen auf Personen, Gruppen und Gesellschaft.
 
-# Defaults
+# Build Settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Default Layout (Enables zero-frontmatter Markdown files)
 defaults:
   - scope:
-      path: "" # applies to all files in the repo
+      path: ""
     values:
-      layout: "default" # default layout selected
+      layout: "default"
 
-# UI Labels (Configurable without touching HTML)
+# Exclude non-site files from build
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# UI Labels (English defaults, configurable without touching HTML)
 ui:
-  theme_button: "Switch Mode"
-  default_section_label: "Links"
-  menu_header: "Gitslate"
+  search_placeholder: "Search texts or #tags... (/)"
+  clear_filter: "Clear tag filter"
   prev_label: "Previous"
   next_label: "Next"
-
-# Jekyll Settings
-remote_theme: jekyll/minima
-data_source: .
+  toc_title: "Contents"
