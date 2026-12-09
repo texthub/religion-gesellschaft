@@ -1,4 +1,3 @@
-<!-- menu: Einführung -->
 # **Geistlicher Kampf, Befreiungsdienst und NAR: Eine Einführung**
 
 *Eine Einführung ohne Vorkenntnisse in eine wenig bekannte Denkweise, die sich in Teilen des Christentums findet. Erklärt werden geistlicher Kampf, Dämonisierung, Befreiungsdienst, Manipulation und Gaslighting sowie die New Apostolic Reformation mit Dominionismus und 7 Mountain Mandate. Der Text zeigt, wie aus einem Verdacht eine Gewissheit werden und schädigendes Handeln als Hilfe erscheinen kann. Er beschreibt mögliche Folgen für Betroffene, Außenstehende und Kinder, auch durch Gerede und Meldungen an Behörden, und warum die Ursache oft verborgen bleibt.*
@@ -94,5 +93,5 @@ Die beschriebene Denkweise beruht auf der Vorstellung eines unsichtbaren Krieges
 ---
 
 tags: geistlicherkampf befreiungsdienst nar einführung  
-
+menu: Einführung
 2026-12-08 14:49
