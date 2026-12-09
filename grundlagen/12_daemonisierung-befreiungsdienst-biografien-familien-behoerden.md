@@ -1,10 +1,3 @@
-
-2026-12-08_daemonisierung_befreiungsdienst_biografien_familien_behoerden.md
-100 %
-
-Markdown
-
-Vorschau
 # **Dämonisierung und Befreiungsdienst: Wie ein Verdacht in Biografien, Familien und Behörden wirken kann**
 *Eine Vertiefung dazu, wie ein dämonisierender Verdacht im Umfeld der New Apostolic Reformation und verwandter charismatischer Strömungen in Biografien, Familien und Institutionen wirken kann. Beschrieben werden Weltbild, Netzwerke und Ausbildung, die Verfestigung des Verdachts, Befreiungsdienst, Sündenbockbildung, Manipulation und Gaslighting sowie sich selbst verstärkende Kreisläufe. Besonders betrachtet werden Behörden, Arztpraxen, Kindergärten und Grundschulen. Erwogen wird auch, wie eine religiöse Zuschreibung in die Sprache seelischer Störung wechseln und amtliches Handeln bestimmen kann. Die ersten Abschnitte legen die Grundlagen. Wer die Einführung kennt, kann bei „Wie der Verdacht entsteht und sich verfestigt“ einsteigen.*
 ## **Worum es geht**
@@ -63,6 +56,7 @@ Der Glaube an einen göttlichen Auftrag kann dazu führen, dass Menschen in ande
 > * [The Conversation: Seven Mountains Mandate](https://theconversation.com/what-is-the-seven-mountains-mandate-and-how-is-it-linked-to-political-extremism-in-the-us-260034): englisch, Überblick  
 > * [Matthew D. Taylor, The Violent Take It by Force](https://drmatthewdtaylor.com/books/the-violent-take-it-by-force): englisch, Buch zur NAR in den USA  
 > * [Maria Hinsenkamp, Visionen eines neuen Christentums](https://www.transcript-verlag.de/978-3-8376-7252-7/visionen-eines-neuen-christentums/?number=978-3-8394-7252-1): Buch zu den Netzwerken, auch im deutschsprachigen Raum
+
 ### **Zu den allgemeinen Mechanismen**
 > * René Girard, Der Sündenbock: wie Gemeinschaften sich gegen Einzelne wenden  
 > * Howard S. Becker, Außenseiter. Zur Soziologie abweichenden Verhaltens: wie Außenseiter durch Zuschreibung entstehen  
